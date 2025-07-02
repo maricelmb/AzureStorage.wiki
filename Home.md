@@ -1,6 +1,6 @@
-Use Case:
+# Use Case:
 1. View all files and containers
-
+![image](https://github.com/user-attachments/assets/2f4f042e-f151-416b-a7c1-c26abd54a841)
 
 2. View/Add/Delete containers  
 ![image](https://github.com/user-attachments/assets/22164b72-2b7c-44a2-ab53-234edbc637bc)
